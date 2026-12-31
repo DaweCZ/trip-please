@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <meta name="theme-color" content="#0b4a4c">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Trip Parade">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="format-detection" content="telephone=no">
+  <title>Trip Parade</title>
+  <meta name="description" content="Plan trips for your guests. Match souvenir magnets across 80 levels, from Paris to Greenland.">
+  <meta name="robots" content="noindex">
+  <meta name="version" content="1.0.0-beta.7 (59b4d38)">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/png" href="./icon-192.png">
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png">
+  <style>#splash{color:#fff7e2;background:#0b4a4c;place-items:center;font:700 20px system-ui,sans-serif;display:grid;position:fixed;inset:0}.ready #splash{display:none}#splash button{font:inherit;color:#17393b;background:#ffcf57;border:0;border-radius:16px;margin:16px auto 0;padding:12px 28px;display:none}#splash.lost{text-align:center;z-index:9}#splash.lost button{display:block}</style>
+  <script>
+    // Hra se nestáhla celá. Místo prázdné obrazovky nabídne další pokus.
+    addEventListener('error', function (event) {
+      if (!event.target || !/^(SCRIPT|LINK)$/.test(event.target.tagName)) return
+      var splash = document.getElementById('splash')
+      splash.className = 'lost'
+      splash.querySelector('span').textContent = 'No connection. Your progress is safe.'
+    }, true)
+  </script>
+  <script type="module" crossorigin src="./assets/index-DaE7ID46.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BQ7gi1bn.css">
+</head>
+<body>
+  <div id="splash"><div><span>Packing your bags…</span><button type="button" onclick="location.reload()">Try again</button></div></div>
+  <div id="app"></div>
+</body>
+</html>
