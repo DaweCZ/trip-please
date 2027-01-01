@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 84" fill="none" stroke="#103e48" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round">
+ <defs>
+  <linearGradient id="sea" x2="0.35" y2="1"><stop stop-color="#bffaf5"/><stop offset="1" stop-color="#41c9d3"/></linearGradient>
+  <linearGradient id="pin" x1="0" x2=".8" y2="1"><stop stop-color="#ff7960"/><stop offset="1" stop-color="#ea392c"/></linearGradient>
+ </defs>
+ <path d="M5 31 29 20 55 30 80 20 83 68 57 79 31 69 5 79Z" fill="url(#sea)"/>
+ <path d="M8 33 28 24 31 40 22 42 17 51H8ZM8 70 28 60 43 63 48 72 31 66 8 75ZM59 60 66 52 79 52 80 66 58 75Z" stroke="none" fill="#9cda6c"/>
+ <path d="M29 23 31 68M55 32 57 75" stroke-width="3.5"/>
+ <path d="m31 24 21 9 2 41-21-8Z" fill="#09666b" opacity=".18" stroke="none"/>
+ <path d="M13 60c8-11 24-1 35-10" stroke-dasharray="4 7" stroke-width="4"/>
+ <path d="M59 49C55 43 40 31 40 20a18 18 0 0 1 36 0c0 11-12 24-17 29Z" fill="url(#pin)"/>
+ <path d="M46 18Q48 9 56 8" stroke="#ffbea1" stroke-width="3"/>
+ <circle cx="58" cy="20" r="7" fill="#fff6c8" stroke-width="3.5"/>
+</svg>
